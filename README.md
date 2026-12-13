@@ -1,7 +1,7 @@
 # ultron-mirror
 
 Container image with the tools for the Home Assistant config mirror: bash, git, openssh, jq,
-rsync, inotify-tools and gitleaks, on Alpine. It runs as a sidecar in the HA pod on the jarvis
+rsync, inotify-tools, gitleaks and busybox `httpd` (for its metrics), on Alpine. It runs as a sidecar in the HA pod on the jarvis
 cluster and commits HA's `/config` to the private `ultron` repo.
 
 The sync script and its configuration are not here: they live in the homeops repo
